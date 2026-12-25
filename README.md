@@ -1,2 +1,4 @@
 # monitor-alarm
 用fastapi和shadcn搭建一个前后端分离的资产资源监控和告警项目
+
+前端用shadcn+reactrouter框架模式。后端用fastapi
