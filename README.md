@@ -1,0 +1,2 @@
+# monitor-alarm
+用fastapi和shadcn搭建一个前后端分离的资产资源监控和告警项目
